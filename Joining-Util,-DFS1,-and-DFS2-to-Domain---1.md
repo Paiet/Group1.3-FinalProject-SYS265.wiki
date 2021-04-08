@@ -1,4 +1,4 @@
-DC1, DC2, MGMT1, MGMT2, W1, and W2 have to be joined to the domain.
+DC1, DC2, MGMT1, MGMT2, W1, and W2 have to be joined to the Domain.
 
-Our domain name: group3.local
+Our Domain Name: group3.local
 
