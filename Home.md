@@ -1,4 +1,4 @@
-# Welcome to Group1.3's SYS-265 Final Project Wiki!
+# Welcome to Group1.3's Final Project Wiki for SYS265!
 # Summary
 Group 1.3 Members:
 * Nicholas Martel
