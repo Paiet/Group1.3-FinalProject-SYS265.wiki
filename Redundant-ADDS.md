@@ -1,8 +1,8 @@
 # Starting Setup
 * 2 AD Windows Server 2019 Core VMs
-  * Hostname: DC01 
+  * Hostname: DC1 
     * IP: 10.0.5.6
-  * Hostname: DC02
+  * Hostname: DC2
     * IP: 10.0.5.5
 * 1 Windows Server 2019 Desktop VM
   * Hostname: MGMT01
@@ -15,21 +15,21 @@
   * Preferred DNS Server: 10.0.5.5
   * Alternate DNS Server: 10.0.5.6
 ## Setting up Redundancy:
-1. Set up DC01 using sconfig command
-   1. DC01 Primary DNS: 10.0.5.6
-   2. DC01 Alternate DNS: 10.0.5.5
-2. Set up DC02 using sconfig command
-   1. DC02 Primary DNS: 10.0.5.5
-   2. DC02 Alternate DNS: 10.0.5.6
+1. Set up DC1 using sconfig command
+   1. DC1 Primary DNS: 10.0.5.6
+   2. DC1 Alternate DNS: 10.0.5.5
+2. Set up DC2 using sconfig command
+   1. DC2 Primary DNS: 10.0.5.5
+   2. DC2 Alternate DNS: 10.0.5.6
 3. Select **Add Roles and Features**.
 4. Select the **MGMT01** Server (Windows Desktop not Core).
 5. Select and install the DNS **Management Tools** in **feature**.
-6. Add DC01 and DC02 in the server finder to add to the mgmt box.
+6. Add DC1 and DC2 in the server finder to add to the mgmt box.
 7. Make the Domain on DC1 using the commands:
    1. `Add-WindowsFeature AD-Domain-Services(Installs ADDS)`
    2. `Install-ADDSForest -DomainName group3.local -InstallDNS`
    * Go through the options and run this through
-   * This sets DC01 as the Domain Controller
+   * This sets DC1 as the Domain Controller
 8. Add DNS Management tools to MGMT01.
 9. Install the Remote Server Administration Tools feature on MGMT01.
 ## MGMT01 Set DC1 as a Domain Controller
