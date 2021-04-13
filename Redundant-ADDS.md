@@ -12,8 +12,8 @@
     * IP: 10.0.5.120
   * Hostname: WKS02
     * IP: 10.0.5.110
-  * Preferred DNS Server: 10.0.5.5
-  * Alternate DNS Server: 10.0.5.6
+  * Preferred DNS Server: 10.0.5.6
+  * Alternate DNS Server: 10.0.5.5
 ## Setting up Redundancy:
 1. Set up DC1 using sconfig command
    1. DC1 Primary DNS: 10.0.5.6
