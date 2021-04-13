@@ -25,16 +25,16 @@
 4. Select the **MGMT01** Server (Windows Desktop not Core).
 5. Select and install the DNS **Management Tools** in **feature**.
 6. Add DC01 and DC02 in the server finder to add to the mgmt box.
-7. Make the Domain on DC01 using the commands:
+7. Make the Domain on DC1 using the commands:
    1. `Add-WindowsFeature AD-Domain-Services(Installs ADDS)`
-   2. `Install-ADDSForest -DomainName group11.local -InstallDNS`
+   2. `Install-ADDSForest -DomainName group3.local -InstallDNS`
    * Go through the options and run this through
    * This sets DC01 as the Domain Controller
 8. Add DNS Management tools to MGMT01.
 9. Install the Remote Server Administration Tools feature on MGMT01.
-## MGMT01 Set DC02 as a Domain Controller
+## MGMT01 Set DC1 as a Domain Controller
 1. In this we would go to the server finder and click on add roles and features then add DNS Server Role. DNS Server Tools
-2. Install Active Directory Domain Services on dc2
+2. Install Active Directory Domain Services on DC2
 3. Then in the window it allows you to promote the server to a domain controller
 4. ADD it to an existing domain
 5. Add the DNS and Global Catalog Services
