@@ -81,7 +81,3 @@ SYS265/master/ansible/ansible.sh
   * Fix: Add the group variables to your inventory.txt
 * module_stderr: Exception calling Create with 1 argument . . .
   * Use win_ping instead of ping
-# Running the big playbook
-* Download the playbook here
-  * wget https://raw.githubusercontent.com/Paiet/Group1.3-FinalProject-SYS265/master/ansible/linux.yaml
- 
