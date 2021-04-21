@@ -21,16 +21,7 @@
 * Open firewall ports for sshd
   * sudo ufw allow ssh
 # Domain Join
-* Pull down this script and run it
-  * wget https://raw.githubusercontent.com/SirSertile/Group1.2-FinalProject-SYS265/master/autojoinub.sh
-  * wget -O autojoin.sh tiny.cc/dug11
-  * The tiny.cc link may have changed.
-  * The script accepts two flags -d and -u
-    * -d specifies the domain
-    * -u specifies the domain admin user
- * What this script does:
-  * Installs samba, samba-common, realmd, oddjob, oddjob-mkdhomedir, sssd, sssd-tools, libnss-sss, libpam-sss, adcli, packagekit
-* Uses the realm join command to join a domain
+* Needs work!!!!!
 # Setting up PFsense for Ansible
 * Using the web interface to configure the firewall, go to System > Advanced
   * Enable SSH and select use public key
@@ -44,8 +35,7 @@
 * Create a local user named deployer with sudo privileges
 * Log in as them and do all your ansible work with this account
 * Install the Ansible install script
-  * wget https://raw.githubusercontent.com/SirSertile/Group1.2-FinalProject-SYS265/master/ansible/ansible.sh
-  * wget -O tiny.cc/ansib
+SYS265/master/ansible/ansible.sh
 * Run this script as a domain administrator
   * This script comes with certain options
     * -i Installs Ansible repositories and creates a key. Run this first on the Ansible controller
@@ -67,8 +57,6 @@
 * Install the nginx role
   * ansible-galaxy install geerlingguy.nginx -p roles/
 * Download the playbook
-  * wget https://raw.githubusercontent.com/SirSertile/Group1.2-FinalProject-SYS265/master/ansible/nginx.yaml
-  * wget -O nginx.yaml tiny.cc/nxg11
   * If your host is not named util, change the hosts line to reflect the correct hostname
   * This playbook installs nginx on the util host
 * Run the playbook
