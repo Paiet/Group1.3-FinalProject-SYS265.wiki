@@ -20,8 +20,6 @@
   * systemctl start sshd
 * Open firewall ports for sshd
   * sudo ufw allow ssh
-# Domain Join
-* Needs work!!!!!
 # Setting up PFsense for Ansible
 * Using the web interface to configure the firewall, go to System > Advanced
   * Enable SSH and select use public key
@@ -47,9 +45,11 @@ SYS265/master/ansible/ansible.sh
   * ansible-galaxy collection install pfsensible.core
 * Create a inventory.txt
 * Use this format
+
 [group_name]
   hostname
   1.2.3.4
+
 * Create multiple sections for your util host, firewall, dhcp boxes, and any other
 * Test this by pinging
 * ansible -i <path to inventory.txt> -m ping all
@@ -83,31 +83,5 @@ SYS265/master/ansible/ansible.sh
   * Use win_ping instead of ping
 # Running the big playbook
 * Download the playbook here
-  * wget https://raw.githubusercontent.com/SirSertile/Group1.2-FinalProject-SYS265/master/ansible/linux.yaml
-  * wget -O linux.yaml tiny.cc/lng11
-* Run the playbook on all the hosts
-  * ansible-playbook -i inventory.txt roles/linux.yaml
-  * Run it with the -C option first to dry-run it and tweak settings as desired.
-* What does this playbook do?
-  * Split into 3 main sections
-    * Installing apt package
-      * This targets the ubuntu boxes
-      * Runs the command apt-get install -y ranger
-      * Ranger is a file browser that works in a terminal and uses vim-like commands.
-      * This uses the become: true option to escalate to sudo
-    * Installing yum package
-      * This targets the centos boxes
-      * Runs the command yum install -y git
-      * This uses the become: true option to escalate to sudo
-      * Creating a linux user
-      * This targets the centos boxes
-      * This uses the become: true option to escalate to sudo
-      * Runs the command adduser Devin to create a user
-      * Runs the command echo "DEVINpass" | passwd Devin -e -w 30 -x 60
-        * This uses shell: instead of command: as shell: allows interpretation of pipes and other shell commands
-        * This sets the default password to DEVINpass
-        * Requires a new password at 60 days and warns about this at 30 days.
-        * -e means that when Devin first logs in, he will be prompted about creating a new password.
-* Creating a Windows user
-  * This targets the domain controllers group
-  * This uses the win_domain_user module to create a domain user
+  * wget https://raw.githubusercontent.com/Paiet/Group1.3-FinalProject-SYS265/master/ansible/linux.yaml
+ 
