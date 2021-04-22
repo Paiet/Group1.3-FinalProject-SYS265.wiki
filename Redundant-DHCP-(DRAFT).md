@@ -55,7 +55,7 @@ SYS265/master/ansible/ansible.sh
 * ansible -i <path to inventory.txt> -m ping all
 # Setting up Ansible to deploy nginx
 * Install the nginx role
-  * ansible-galaxy install geerlingguy.nginx -p roles/
+  * ansible-galaxy install group3.nginx -p roles/
 * Download the playbook
   * If your host is not named util, change the hosts line to reflect the correct hostname
   * This playbook installs nginx on the util host
@@ -69,7 +69,7 @@ SYS265/master/ansible/ansible.sh
 * Add this to the end of the line. These variables store login credentials and other important things
 `ansible_user=<username> ansible_password=<password> ansible_connection=winrm ansible_port=5986 ansible_winrm_server_cert_validation=ignore`
 * Download this script onto your domain controllers and run it
-  * Invoke-WebRequest -OutFile ansible.ps1 https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1
+  * Invoke-WebRequest -OutFile ansible.ps1 https://raw.githubusercontent.com/Ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1
 * Open Powershell on your Domain Controllers and unblock the script and run it
   * Unblock-File ansible.ps1
   * .\ansible.ps1
