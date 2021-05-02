@@ -1,5 +1,5 @@
 ## Summary
-Setup docker with Redmine. Redmine is a project management software.
+Setup docker with Redmine. Redmine is a project management software that the gamer people like to use.
 
 ## Networking
 * Set the hostname of the box
