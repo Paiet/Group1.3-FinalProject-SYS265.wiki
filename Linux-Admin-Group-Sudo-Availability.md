@@ -33,11 +33,11 @@ Name: activate mkhomedir Default: yes Priority: 900 Session-Type: Additional Ses
   - `sudo pam auth-update`
 * Restart sssd service
   - `sudo systemctl restart sssd`
-  - `id user@group11.local`
+  - `id user@group3.local`
 ## Enable sudo permissions for the linux_admin group
 * Edit the sudoers file
   - `visudo`
 * Add the following line
-  - `%linux_admins@group11.local ALL=(ALL) ALL`
+  - `%linux_admins@group3.local ALL=(ALL) ALL`
 * Save and exit the file
 * Use the su command to test sudo functionality in your new account. 
