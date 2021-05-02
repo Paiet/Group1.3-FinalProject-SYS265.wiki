@@ -1,17 +1,17 @@
-## Summary 
+# Summary 
 Create a group called linux_admins on windows AD. Most of the work for this will be done on the mgmt01 domain management box and the docker box.
 
-# Network configuration on docker
+## Network configuration on docker
 * Make sure docker has matching network configuration
   * Hostname: Docker
   * IP: 10.0.5.50/24
   * DNS Servers: 10.0.5.5, 10.0.5.6
   * Search Domain: group3.local
-# Network configuration on mgmt01
+## Network configuration on mgmt01
 * Make sure mgmt01 has matching network configuration
   * Hostname: MGMT01
   * IP: 10.0.5.10/24
-# Create the group
+## Create the group
 * Open Powershell
 * Create a new group called linux_admins
   * New-ADGroup -Name "linux_admins" -GroupCategory Security -GroupScope Global
