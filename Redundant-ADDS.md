@@ -33,7 +33,7 @@
 8. Add DNS Management tools to MGMT01.
 9. Install the Remote Server Administration Tools feature on MGMT01.
 ## MGMT01 Set DC1 as a Domain Controller
-1. In this we would go to the server finder and click on add roles and features then add DNS Server Role. DNS Server Tools
+1. Go to the server finder and click on add roles and features then add DNS Server Role; DNS Server Tools
 2. Install Active Directory Domain Services on DC2
 3. Then in the window it allows you to promote the server to a domain controller
 4. ADD it to an existing domain
