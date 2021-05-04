@@ -5,16 +5,19 @@ To start:
 - netsh advfirewall firewall add rule name="Inbound Rule for RDP Port 3389" dir=in action=allow protocol=TCP localport==3389
 - to allow 3389
 
-- Create an organizational unit for the workstations and their users. (Under active directory users and computers, right click left pane and select new -> organizational unit)
-- Add said users and computers to the OU. (drag and drop from users and computer, or create new)
-- Open group policy management under tools and create a new group policy. (Right click left pane under desired location for GPO)
 
-Next:
+General OU deployment structure:
+
+- Create an organizational unit for the workstations and their users. (Under active directory users and computers, right click left pane and select new -> organizational unit) This can be named whatever you want and will be used to apply different options to users and computers that you add to it. 
+- Add said users and computers to the OU. (drag and drop from users and computer, wks1 wks2 mgmt1)
+- Open group policy management under tools and create a new group policy. (Right click left pane under desired location for GPO) Here you can link gpos and OUs to have a plethora of options enabled or disabled for desired systems. 
+
+On mgmt1:
 
 - Right click on the GPO you would like to add options to and open the GPO editor
 
 Changing Background Based On OU:
-
+- create ou 
 - navigate to the GPO editor
 - Go to user configuration -> Administrative templates -> Desktop -> Desktop wallpaper: Enabled (and desktop wallpaper path specified; preferably in a dfs share to ensure it works)
 
@@ -35,3 +38,4 @@ on each wks:
 - Then under system properties the remote tab enable rdp
 (you may have to put in domain user and password)
 
+*Go to the command prompt on MGMT1, W1, and W2 and run the command "gpupdate /force". Then reboot them*
