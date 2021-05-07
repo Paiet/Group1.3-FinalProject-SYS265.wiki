@@ -3,7 +3,7 @@
 Group 1.3 Members:
 * Nicholas Martel
 * Sam Guinther
-# Build Instructions
+# Build Instructions (Including Steps in Order)
 * [Redundant ADDS](https://github.com/Paiet/Group1.3-FinalProject-SYS265/wiki/Redundant-ADDS) - 1
 * [Redundant DHCP](https://github.com/Paiet/Group1.3-FinalProject-SYS265/wiki/Redundant-DHCP) - 2 
 * [Joining Util, DFS1, and DFS2 to Domain](https://github.com/Paiet/Group1.3-FinalProject-SYS265/wiki/Joining-Util,-DFS1,-and-DFS2-to-Domain) - 1+
