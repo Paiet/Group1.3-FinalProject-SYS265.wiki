@@ -4,13 +4,13 @@ Group 1.3 Members:
 * Nicholas Martel
 * Sam Guinther
 # Build Instructions
-* [Redundant ADDS](https://github.com/Paiet/Group1.3-FinalProject-SYS265/wiki/Redundant-ADDS) -1
-* [Redundant DHCP](https://github.com/Paiet/Group1.3-FinalProject-SYS265/wiki/Redundant-DHCP) -2 
-* [Joining Util, DFS1, and DFS2 to Domain](https://github.com/Paiet/Group1.3-FinalProject-SYS265/wiki/Joining-Util,-DFS1,-and-DFS2-to-Domain) -1+
-* [Ansible](https://github.com/Paiet/Group1.3-FinalProject-SYS265/wiki/Ansible) -3, 4, 11, 12, 13, 14 
-* [Linux-admin group/Sudo availability](https://github.com/Paiet/Group1.3-FinalProject-SYS265/wiki/Linux-Admin-Group-Sudo-Availability) -6
-* [Docker](https://github.com/Paiet/Group1.3-FinalProject-SYS265/wiki/Docker) -7
-* [GPOs](https://github.com/Paiet/Group1.3-FinalProject-SYS265/wiki/GPOs) -8,9,10
+* [Redundant ADDS](https://github.com/Paiet/Group1.3-FinalProject-SYS265/wiki/Redundant-ADDS) - 1
+* [Redundant DHCP](https://github.com/Paiet/Group1.3-FinalProject-SYS265/wiki/Redundant-DHCP) - 2 
+* [Joining Util, DFS1, and DFS2 to Domain](https://github.com/Paiet/Group1.3-FinalProject-SYS265/wiki/Joining-Util,-DFS1,-and-DFS2-to-Domain) - 1+
+* [Ansible](https://github.com/Paiet/Group1.3-FinalProject-SYS265/wiki/Ansible) - 3, 4, 11, 12, 13, 14 
+* [Linux-admin group/Sudo availability](https://github.com/Paiet/Group1.3-FinalProject-SYS265/wiki/Linux-Admin-Group-Sudo-Availability) - 6
+* [Docker](https://github.com/Paiet/Group1.3-FinalProject-SYS265/wiki/Docker) - 7
+* [GPOs](https://github.com/Paiet/Group1.3-FinalProject-SYS265/wiki/GPOs) - 8, 9, 10
 # Milestones
 * Milestone 1's RVTM and Demonstration Video:
   * [RVTM for Milestone 1](https://github.com/Paiet/Group1.3-FinalProject-SYS265/wiki/RVTM-for-Milestone-1)
